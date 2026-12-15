@@ -1,11 +1,11 @@
 ---
 name: motion-library
-description: 網頁動態效果庫，327 種效果，分成文字、按鈕、表單、卡片、媒體、圖形、背景、版面、游標，每種都有可直接交給 AI 的繁中提示詞和可運作的 CSS/GSAP/Canvas 原始碼。做網頁要加動畫、進場或轉場、hover 效果、捲動效果，或使用者說「加個動態」「動起來」「有沒有酷一點的效果」「motion library」時使用。
+description: 網頁動態效果庫，三百多種效果，分成文字、按鈕、表單、卡片、媒體、圖形、背景、版面、游標，每種都有可直接交給 AI 的繁中提示詞和可運作的 CSS/GSAP/Canvas 原始碼。做網頁要加動畫、進場或轉場、hover 效果、捲動效果，或使用者說「加個動態」「動起來」「有沒有酷一點的效果」「motion library」時使用。
 ---
 
 # 動態效果庫
 
-資料來自 [Motion Library 動態收藏](https://kittenjam-motion-library.vercel.app/)，這裡用的是每日快取站。
+資料來自 [Motion Library 動態收藏](https://motion.kittenjam.com/)，這裡用的是每日快取站。
 
 ## 怎麼找
 
