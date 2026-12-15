@@ -18,6 +18,8 @@
 
 ### 給 AI 用
 
+原站現在有官方 MCP（`https://motion.kittenjam.com/mcp`，設定方式見[原站 Q&A](https://motion.kittenjam.com/faq/)），一般情況接那個就好。需要預覽動畫的 JS、CSS 原始碼時再用下面的 skill。
+
 把 skill 裝進 agent 的 skill 目錄（Claude Code 為例）：
 
 ```bash

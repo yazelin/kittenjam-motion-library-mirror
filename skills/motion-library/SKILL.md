@@ -5,7 +5,7 @@ description: 網頁動態效果庫，三百多種效果，分成文字、按鈕�
 
 # 動態效果庫
 
-資料來自 [Motion Library 動態收藏](https://motion.kittenjam.com/)，這裡用的是每日快取站。
+資料來自 [Motion Library 動態收藏](https://motion.kittenjam.com/)，這裡用的是每日快取站。原站另有官方 MCP（`https://motion.kittenjam.com/mcp`），已經接上時，搜尋與取提示詞用 MCP；要 JS、CSS 原始碼才用下面的 `motion.py`。
 
 ## 怎麼找
 
